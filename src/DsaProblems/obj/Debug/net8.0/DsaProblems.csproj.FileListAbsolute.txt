@@ -1,0 +1,14 @@
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/bin/Debug/net8.0/DsaProblems
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/bin/Debug/net8.0/DsaProblems.deps.json
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/bin/Debug/net8.0/DsaProblems.runtimeconfig.json
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/bin/Debug/net8.0/DsaProblems.dll
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/bin/Debug/net8.0/DsaProblems.pdb
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/obj/Debug/net8.0/DsaProblems.GeneratedMSBuildEditorConfig.editorconfig
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/obj/Debug/net8.0/DsaProblems.AssemblyInfoInputs.cache
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/obj/Debug/net8.0/DsaProblems.AssemblyInfo.cs
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/obj/Debug/net8.0/DsaProblems.csproj.CoreCompileInputs.cache
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/obj/Debug/net8.0/DsaProblems.dll
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/obj/Debug/net8.0/refint/DsaProblems.dll
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/obj/Debug/net8.0/DsaProblems.pdb
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/obj/Debug/net8.0/DsaProblems.genruntimeconfig.cache
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/obj/Debug/net8.0/ref/DsaProblems.dll
