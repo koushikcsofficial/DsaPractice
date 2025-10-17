@@ -12,3 +12,4 @@
 /Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/obj/Debug/net8.0/DsaProblems.pdb
 /Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/obj/Debug/net8.0/DsaProblems.genruntimeconfig.cache
 /Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/obj/Debug/net8.0/ref/DsaProblems.dll
+/Users/koushiksaha/Developer/Repositories/DsaPractice/src/DsaProblems/obj/Debug/net8.0/DsaProblems.sourcelink.json

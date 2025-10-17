@@ -102,3 +102,4 @@
 /Users/koushiksaha/Developer/Repositories/DsaPractice/tests/DsaProblems.Tests/obj/Debug/net8.0/DsaProblems.Tests.pdb
 /Users/koushiksaha/Developer/Repositories/DsaPractice/tests/DsaProblems.Tests/obj/Debug/net8.0/DsaProblems.Tests.genruntimeconfig.cache
 /Users/koushiksaha/Developer/Repositories/DsaPractice/tests/DsaProblems.Tests/obj/Debug/net8.0/ref/DsaProblems.Tests.dll
+/Users/koushiksaha/Developer/Repositories/DsaPractice/tests/DsaProblems.Tests/obj/Debug/net8.0/DsaProblems.Tests.sourcelink.json
